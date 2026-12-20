@@ -11,8 +11,8 @@ Full-stack software engineer building C#/.NET microservices on Azure and Kuberne
 | --- | --- | --- |
 | [**Dossier**](https://github.com/caiteesmith/dossier) · [live](https://dossierstudiomanagement.netlify.app/) | Studio management and CRM for wedding photographers: leads kanban, bookings, contracts, invoices, and a client portal. | ASP.NET Core, .NET 10, EF Core, PostgreSQL, React, TypeScript |
 | [**JobSpawn**](https://github.com/caiteesmith/application-tracker-ng) · [live](https://jobspawn.netlify.app/) | Job search tracker with a drag-and-drop board, reply-rate funnel, and salary analytics. | Angular, TypeScript, Supabase, Vitest |
+| [**SpareChange**](https://github.com/caiteesmith/spare-change) · [live](https://sparechangeapp.netlify.app/) | Friendly everyday budget that shows what's left over, with debt payoff, net worth, and mortgage payoff tools. | Angular, TypeScript, Supabase, Vitest |
 | [**Portfolio**](https://github.com/caiteesmith/portfolio) · [live](https://caiteesmith.com) | My portfolio, with case studies of the systems I've built at work. | React, Vite, Tailwind, Framer Motion |
-| [**The Financial Breakdown**](https://github.com/caiteesmith/the-financial-breakdown) · [live](https://the-financial-breakdown.streamlit.app/) | Cash flow, net worth, emergency fund, and mortgage payoff tools. | Python, Streamlit, Supabase |
 | [**Photo Ops Suite**](https://github.com/caiteesmith/photo-ops-suite) · [live](https://photo-ops-suite.streamlit.app/) | Wedding day timeline builder, sunset planner, and editing workload estimator. | Python, Streamlit |
 
 ## 💻 Tech Stack
